@@ -1,4 +1,4 @@
-<h1 align="center">✨ Fullstack Chat & Video Calling App ✨</h1>
+<h1 align="center">✨ EchoX ✨</h1>
 
 
 
